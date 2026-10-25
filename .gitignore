@@ -1,0 +1,28 @@
+# Dependency caches / build output
+node_modules/
+dist/
+build/
+*.pyc
+__pycache__/
+.venv/
+.env
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+
+# Runtime application data (created locally at run time)
+backend/data/vcs.db
+backend/data/uploads/*
+backend/data/exports/*
+backend/data/jobs/*
+backend/data/transcripts/*
+backend/data/models/*
+!backend/data/.gitkeep
+!backend/data/uploads/.gitkeep
+!backend/data/exports/.gitkeep
+!backend/data/jobs/.gitkeep
+!backend/data/transcripts/.gitkeep
+!backend/data/models/.gitkeep
